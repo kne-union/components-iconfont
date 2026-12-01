@@ -1,6 +1,6 @@
 {
   "name": "@kne-components/components-iconfont",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "基础字体图标",
   "repository": {
     "type": "git",
@@ -21,7 +21,8 @@
   ],
   "scripts": {
     "start": "npm run build:icon && cross-env PORT=3001 COMPONENTS_NAME=components-iconfont MODULES_DEV_PUBLIC_URL=/ craco start",
-    "build": "npm run build:icon && cross-env COMPONENTS_NAME=components-iconfont MODULES_DEV_PUBLIC_URL=/components-iconfont  craco build",
+    "build": "npm run build:icon && cross-env COMPONENTS_NAME=components-iconfont MODULES_DEV_PUBLIC_URL=/components-iconfont REMOTE_ONLY=true craco build",
+    "build:docs": "npm run build:icon && cross-env COMPONENTS_NAME=components-iconfont MODULES_DEV_PUBLIC_URL=/components-iconfont craco build",
     "build:icon": "node scripts/build-icon.js",
     "test": "craco test --coverage",
     "eject": "react-scripts eject",
@@ -68,7 +69,7 @@
   "devDependencies": {
     "@kne/craco": "^7.1.4",
     "@kne/craco-module-federation": "^1.1.8",
-    "@kne/modules-dev": "^2.4.18",
+    "@kne/modules-dev": "^2.5.0",
     "@kne/remote-loader": "^1.2.3",
     "cross-env": "^7.0.3",
     "fs-extra": "^11.1.1",
