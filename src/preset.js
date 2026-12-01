@@ -10,7 +10,7 @@ const componentsCoreRemote = {
   remote: 'components-core',
   url: 'https://uc.fatalent.cn',
   tpl: '{{url}}/packages/@kne-components/{{remote}}/{{version}}/build',
-  defaultVersion: '0.3.16'
+  defaultVersion: '0.7.13'
 };
 
 remoteLoaderPreset({
